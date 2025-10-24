@@ -1,0 +1,36 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRMIST Student Reminder App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container fade-in">
+    <header class="app-header">
+      <!-- logo removed -->
+      <h1>SRMIST Student Reminder App</h1>
+      <button id="themeToggle">🌙</button>
+    </header>
+
+    <p id="clock" class="fade-in"></p>
+
+    <div class="input-section slide-up">
+      <input type="text" id="task" placeholder="Enter your reminder...">
+      <input type="date" id="date">
+      <input type="time" id="time">
+      <button id="addBtn">Add Reminder</button>
+    </div>
+
+    <h2 class="fade-in">Your Reminders</h2>
+    <ul id="reminderList" class="fade-in"></ul>
+
+    <button id="clearAll" class="clear-btn bounce">Clear All</button>
+  </div>
+
+  <audio id="alertSound" src="https://www.soundjay.com/buttons/sounds/beep-07.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
